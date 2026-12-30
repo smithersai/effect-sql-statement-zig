@@ -1,0 +1,10 @@
+{
+  "name": "effect-sql-oracle",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@effect/sql-pg": "4.1.1",
+    "effect": "4.1.1",
+    "pg": "8.16.3"
+  }
+}
